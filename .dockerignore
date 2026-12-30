@@ -1,1 +1,2 @@
-vendor/orchestra/testbench-core/laravel/storage/
+composer.lock
+vendor/
