@@ -6,6 +6,10 @@ and this project adheres to [Semantic Versioning](http://semver.org/).
 
 ## [Unreleased]
 
+## [0.5.0] - 2026-12-29
+
+_Stable release based on [0.5.0-rc.1]._
+
 ## [0.5.0-rc.1] - 2026-12-29
 
 ## [0.4.0] - 2026-12-27
@@ -54,6 +58,7 @@ _Stable release based on [0.1.0-rc.1]._
 - New changelog file.
 
 [Unreleased]: https://github.com/internetguru/laravel-images/compare/staging...dev
+[0.5.0]: https://github.com/internetguru/laravel-images/compare/v0.4.0...v0.5.0
 [0.5.0-rc.1]: https://github.com/internetguru/laravel-images/compare/v0.4.0...staging
 [0.4.0]: https://github.com/internetguru/laravel-images/compare/v0.3.0...v0.4.0
 [0.4.0-rc.1]: https://github.com/internetguru/laravel-images/compare/v0.3.0...staging
